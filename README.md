@@ -17,6 +17,12 @@ A clean, simple weather application that fetches and displays current weather co
 - JavaScript
 - OpenWetherApp
 
+## Getting Started
+
+```bash
+git clone https://github.com/mhdakiv/Weather-App.git
+```
+
 ## How it works
 - User enters a city name
 - App sends request to the open weather app
